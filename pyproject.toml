@@ -1,0 +1,14 @@
+[project]
+name = "shape-modeling-with-circles"
+version = "1.0.0"
+description = "Task 2: tube-like shapes generated from user placed circles"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "pyside6>=6.6",
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
