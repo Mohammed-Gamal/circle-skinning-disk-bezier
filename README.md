@@ -4,6 +4,8 @@ Desktop application for the Geometric Modelling course. The user places
 circles on the screen with the mouse and the program builds a tube-like
 shape around them, in the order the circles were placed.
 
+https://github.com/user-attachments/assets/b7808328-bb88-4180-8ddd-5323b3ee56af
+
 Both methods offered by the task sheet are implemented:
 
 | Method | Source | Idea |
